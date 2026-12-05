@@ -1,0 +1,45 @@
+class Mascota:
+    """ Clase que representa a una mascota en el mundo real. """
+
+    # Método constructor: Define los atributos de la clase
+    def __init__(self, nombre, especie, edad):
+        self.nombre = nombre      # Atributo 1
+        self.especie = especie    # Atributo 2
+        self.edad = edad          # Atributo 3
+
+    # Método 1: Muestra la información de la mascota
+    def mostrar_informacion(self):
+        print(f"--- Ficha de la Mascota ---")
+        print(f"Nombre: {self.nombre}")
+        print(f"Especie: {self.especie}")
+        print(f"Edad: {self.edad} años")
+        print("---------------------------")
+
+    # Método 2: Simula que la mascota hace un sonido
+    def hacer_sonido(self):
+        if self.especie.lower() == "perro":
+            print(f"{self.nombre} dice: ¡Guau guau!")
+        elif self.especie.lower() == "gato":
+            print(f"{self.nombre} dice: ¡Miau miau!")
+        else:
+            print(f"{self.nombre} hace un sonido característico de su especie.")
+
+
+# --- Creación y uso de objetos (Requisito: al menos 2 objetos) ---
+
+# Creamos el primer objeto (El perro Cometa)
+print("Registrando mascota 1...")
+mascota_1 = Mascota("Cometa", "Perro", 3)
+
+# Utilizamos sus métodos
+mascota_1.mostrar_informacion()
+mascota_1.hacer_sonido()
+print("\n")
+
+# Creamos el segundo objeto (La gata Pam)
+print("Registrando mascota 2...")
+mascota_2 = Mascota("Pam", "Gato", 2)
+
+# Utilizamos sus métodos
+mascota_2.mostrar_informacion()
+mascota_2.hacer_sonido()
